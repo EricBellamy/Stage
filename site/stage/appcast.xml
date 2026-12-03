@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Stage</title>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Mon, 30 Nov 2026 05:43:37 -0500</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <title>1.5.0</title>
+            <pubDate>Thu, 03 Dec 2026 03:08:57 -0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/EricBellamy/Stage/releases/download/v1.4.0-11/Stage-1.4.0-11.zip" length="6493619" type="application/octet-stream" sparkle:edSignature="InwTzNO4yylUBzNZOLDn5G4slfJeGOVDON5N6UFmWQGpteQ9K1X1x4+nDN2+cQkjVNUbTnGVkQVv1usYNrNOBg=="></enclosure>
+            <enclosure url="https://github.com/EricBellamy/Stage/releases/download/v1.5.0-12/Stage-1.5.0-12.zip" length="6514341" type="application/octet-stream" sparkle:edSignature="nnvMkuHTt9wI/ZdG3xpgrAKqE0vj5MbmNeJwhc5UrZyDImoNsM3xweCw3WISH3HwIimd7y044jIhaQTkiQG9Cg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SfICMTyWmENDKjKN6HQcS1JLz/ONy8G67DCKb2R+lLDWVQ658kt3oKIwne14v/4ohTjbn8heQ4gT/qCr6sNTAg==
+edSignature: nt3JTSycenu9Q88/kPcLcpRlR5lVa7SmFQ0PYvxN5ZzkCUrYNajKAUf1nkUv5RptckG1q+NVMLZ/GK6KEitRDA==
 length: 1121
 -->

@@ -11,6 +11,12 @@
     "source_commit": "8d82c7a39896667f45b740ce470f58ddf2fb6a19",
     "version": "1.4.0"
   },
+  "12": {
+    "app_cdhash": "0e1361ee3aab1df06e7c27bada5ada4444df22a6",
+    "archive_sha256": "0992183a24d3a143667b54bec63d748f21732fda53c2112bea91bb2013e6a4af",
+    "source_commit": "74d1f3ff394a9773a87f4c0f38e8b59ef4354d96",
+    "version": "1.5.0"
+  },
   "2": {
     "app_cdhash": "7471294153e447cb0e8ddd1d2f92c5760fd3f8d0",
     "archive_sha256": "b73e25e42062c89d0f584e7384a0b3651e1720c22452f4e4bb4d4f09d57ecac1",
